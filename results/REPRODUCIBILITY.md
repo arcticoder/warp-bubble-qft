@@ -10,7 +10,7 @@
 A virtual environment was created and dependencies installed:
 
 ```bash
-cd /home/echo_/Code/asciimath/warp-bubble-qft
+cd <workspace>/warp-bubble-qft
 python -m venv .venv
 source .venv/bin/activate  # or .venv/bin/activate on Linux/Mac
 pip install -U pip
