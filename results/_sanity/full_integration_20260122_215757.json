@@ -12,7 +12,7 @@
     "include_qi_3d": true,
     "qi_3d_grid": 8,
     "qi_3d_t_final": 0.05,
-    "results_dir": "/home/echo_/Code/asciimath/warp-bubble-qft/results/_sanity",
+    "results_dir": "<workspace>/warp-bubble-qft/results/_sanity",
     "save_results": true
   },
   "summary": {

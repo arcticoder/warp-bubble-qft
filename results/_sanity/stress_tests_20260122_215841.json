@@ -4,7 +4,7 @@
     "trials": 5,
     "sigma_noise": 0.01,
     "seed": 42,
-    "results_dir": "/home/echo_/Code/asciimath/warp-bubble-qft/results/_sanity",
+    "results_dir": "<workspace>/warp-bubble-qft/results/_sanity",
     "save_results": true
   },
   "edge_cases": [
